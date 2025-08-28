@@ -1,0 +1,11 @@
+### PUT request to update patient
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name": "Jennie Nichols",
+  "email": "jennie.nichols@example.com",
+  "address": "2436 Main Street, Springfield, IL 62704, United States",
+  "dateOfBirth": "1992-03-08"
+}
+###

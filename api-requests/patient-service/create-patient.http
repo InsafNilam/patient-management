@@ -1,0 +1,13 @@
+### POST request to create patient
+POST http://lb-5c615913.elb.localhost.localstack.cloud:4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Jennie Nichols1",
+  "email": "jennie.nichols1@example.com",
+  "address": "2436 Main Street, Springfield, IL 62704, United States",
+  "dateOfBirth": "1992-03-08",
+  "registeredDate": "2007-07-09"
+}
+###
